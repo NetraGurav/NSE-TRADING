@@ -1,0 +1,95 @@
+
+--- RAW PAYLOAD: GMRINFRA (token=13528) mode=SNAP_QUOTE ---
+  top-level keys: ['52_week_high_price', '52_week_low_price', 'average_traded_price', 'best_5_buy_data', 'best_5_sell_data', 'closed_price', 'exchange_timestamp', 'exchange_type', 'high_price_of_the_day', 'last_traded_price', 'last_traded_quantity', 'last_traded_timestamp', 'low_price_of_the_day', 'lower_circuit_limit', 'open_interest', 'open_interest_change_percentage', 'open_price_of_the_day', 'sequence_number', 'subscription_mode', 'subscription_mode_val', 'token', 'total_buy_quantity', 'total_sell_quantity', 'upper_circuit_limit', 'volume_trade_for_the_day']
+
+  best_5_buy_data (5 entries):
+    [0] {'flag': 1, 'quantity': 276, 'price': 10342, 'no of orders': 2}
+        -> flag=1 quantity=276 price(raw)=10342 price(Rs)=103.42 no_of_orders=2
+    [1] {'flag': 1, 'quantity': 1613, 'price': 10341, 'no of orders': 7}
+        -> flag=1 quantity=1613 price(raw)=10341 price(Rs)=103.41 no_of_orders=7
+    [2] {'flag': 1, 'quantity': 10036, 'price': 10340, 'no of orders': 14}
+        -> flag=1 quantity=10036 price(raw)=10340 price(Rs)=103.40 no_of_orders=14
+
+  best_5_sell_data (5 entries):
+    [0] {'flag': 0, 'quantity': 3382, 'price': 10347, 'no of orders': 3}
+        -> flag=0 quantity=3382 price(raw)=10347 price(Rs)=103.47 no_of_orders=3
+    [1] {'flag': 0, 'quantity': 1029, 'price': 10348, 'no of orders': 4}
+        -> flag=0 quantity=1029 price(raw)=10348 price(Rs)=103.48 no_of_orders=4
+    [2] {'flag': 0, 'quantity': 1616, 'price': 10349, 'no of orders': 7}
+        -> flag=0 quantity=1616 price(raw)=10349 price(Rs)=103.49 no_of_orders=7
+
+--- RAW PAYLOAD: RELIANCE (token=2885) mode=SNAP_QUOTE ---
+  top-level keys: ['52_week_high_price', '52_week_low_price', 'average_traded_price', 'best_5_buy_data', 'best_5_sell_data', 'closed_price', 'exchange_timestamp', 'exchange_type', 'high_price_of_the_day', 'last_traded_price', 'last_traded_quantity', 'last_traded_timestamp', 'low_price_of_the_day', 'lower_circuit_limit', 'open_interest', 'open_interest_change_percentage', 'open_price_of_the_day', 'sequence_number', 'subscription_mode', 'subscription_mode_val', 'token', 'total_buy_quantity', 'total_sell_quantity', 'upper_circuit_limit', 'volume_trade_for_the_day']
+
+  best_5_buy_data (5 entries):
+    [0] {'flag': 1, 'quantity': 324, 'price': 131060, 'no of orders': 2}
+        -> flag=1 quantity=324 price(raw)=131060 price(Rs)=1310.60 no_of_orders=2
+    [1] {'flag': 1, 'quantity': 52, 'price': 131050, 'no of orders': 2}
+        -> flag=1 quantity=52 price(raw)=131050 price(Rs)=1310.50 no_of_orders=2
+    [2] {'flag': 1, 'quantity': 79, 'price': 131040, 'no of orders': 2}
+        -> flag=1 quantity=79 price(raw)=131040 price(Rs)=1310.40 no_of_orders=2
+
+  best_5_sell_data (5 entries):
+    [0] {'flag': 0, 'quantity': 239, 'price': 131100, 'no of orders': 4}
+        -> flag=0 quantity=239 price(raw)=131100 price(Rs)=1311.00 no_of_orders=4
+    [1] {'flag': 0, 'quantity': 692, 'price': 131110, 'no of orders': 9}
+        -> flag=0 quantity=692 price(raw)=131110 price(Rs)=1311.10 no_of_orders=9
+    [2] {'flag': 0, 'quantity': 487, 'price': 131120, 'no of orders': 7}
+        -> flag=0 quantity=487 price(raw)=131120 price(Rs)=1311.20 no_of_orders=7
+
+--- RAW PAYLOAD: IDFCFIRSTB (token=11184) mode=SNAP_QUOTE ---
+  top-level keys: ['52_week_high_price', '52_week_low_price', 'average_traded_price', 'best_5_buy_data', 'best_5_sell_data', 'closed_price', 'exchange_timestamp', 'exchange_type', 'high_price_of_the_day', 'last_traded_price', 'last_traded_quantity', 'last_traded_timestamp', 'low_price_of_the_day', 'lower_circuit_limit', 'open_interest', 'open_interest_change_percentage', 'open_price_of_the_day', 'sequence_number', 'subscription_mode', 'subscription_mode_val', 'token', 'total_buy_quantity', 'total_sell_quantity', 'upper_circuit_limit', 'volume_trade_for_the_day']
+
+  best_5_buy_data (5 entries):
+    [0] {'flag': 1, 'quantity': 141, 'price': 8451, 'no of orders': 1}
+        -> flag=1 quantity=141 price(raw)=8451 price(Rs)=84.51 no_of_orders=1
+    [1] {'flag': 1, 'quantity': 1732, 'price': 8449, 'no of orders': 9}
+        -> flag=1 quantity=1732 price(raw)=8449 price(Rs)=84.49 no_of_orders=9
+    [2] {'flag': 1, 'quantity': 3494, 'price': 8448, 'no of orders': 12}
+        -> flag=1 quantity=3494 price(raw)=8448 price(Rs)=84.48 no_of_orders=12
+
+  best_5_sell_data (5 entries):
+    [0] {'flag': 0, 'quantity': 1447, 'price': 8454, 'no of orders': 5}
+        -> flag=0 quantity=1447 price(raw)=8454 price(Rs)=84.54 no_of_orders=5
+    [1] {'flag': 0, 'quantity': 2089, 'price': 8455, 'no of orders': 8}
+        -> flag=0 quantity=2089 price(raw)=8455 price(Rs)=84.55 no_of_orders=8
+    [2] {'flag': 0, 'quantity': 22769, 'price': 8456, 'no of orders': 15}
+        -> flag=0 quantity=22769 price(raw)=8456 price(Rs)=84.56 no_of_orders=15
+
+--- RAW PAYLOAD: TATAMOTORS (token=3456) mode=SNAP_QUOTE ---
+  top-level keys: ['52_week_high_price', '52_week_low_price', 'average_traded_price', 'best_5_buy_data', 'best_5_sell_data', 'closed_price', 'exchange_timestamp', 'exchange_type', 'high_price_of_the_day', 'last_traded_price', 'last_traded_quantity', 'last_traded_timestamp', 'low_price_of_the_day', 'lower_circuit_limit', 'open_interest', 'open_interest_change_percentage', 'open_price_of_the_day', 'sequence_number', 'subscription_mode', 'subscription_mode_val', 'token', 'total_buy_quantity', 'total_sell_quantity', 'upper_circuit_limit', 'volume_trade_for_the_day']
+
+  best_5_buy_data (5 entries):
+    [0] {'flag': 1, 'quantity': 2, 'price': 34640, 'no of orders': 1}
+        -> flag=1 quantity=2 price(raw)=34640 price(Rs)=346.40 no_of_orders=1
+    [1] {'flag': 1, 'quantity': 683, 'price': 34630, 'no of orders': 7}
+        -> flag=1 quantity=683 price(raw)=34630 price(Rs)=346.30 no_of_orders=7
+    [2] {'flag': 1, 'quantity': 1063, 'price': 34625, 'no of orders': 10}
+        -> flag=1 quantity=1063 price(raw)=34625 price(Rs)=346.25 no_of_orders=10
+
+  best_5_sell_data (5 entries):
+    [0] {'flag': 0, 'quantity': 73, 'price': 34645, 'no of orders': 2}
+        -> flag=0 quantity=73 price(raw)=34645 price(Rs)=346.45 no_of_orders=2
+    [1] {'flag': 0, 'quantity': 530, 'price': 34650, 'no of orders': 3}
+        -> flag=0 quantity=530 price(raw)=34650 price(Rs)=346.50 no_of_orders=3
+    [2] {'flag': 0, 'quantity': 1233, 'price': 34655, 'no of orders': 11}
+        -> flag=0 quantity=1233 price(raw)=34655 price(Rs)=346.55 no_of_orders=11
+
+--- RAW PAYLOAD: INFOSYS (token=1594) mode=SNAP_QUOTE ---
+  top-level keys: ['52_week_high_price', '52_week_low_price', 'average_traded_price', 'best_5_buy_data', 'best_5_sell_data', 'closed_price', 'exchange_timestamp', 'exchange_type', 'high_price_of_the_day', 'last_traded_price', 'last_traded_quantity', 'last_traded_timestamp', 'low_price_of_the_day', 'lower_circuit_limit', 'open_interest', 'open_interest_change_percentage', 'open_price_of_the_day', 'sequence_number', 'subscription_mode', 'subscription_mode_val', 'token', 'total_buy_quantity', 'total_sell_quantity', 'upper_circuit_limit', 'volume_trade_for_the_day']
+
+  best_5_buy_data (5 entries):
+    [0] {'flag': 1, 'quantity': 727, 'price': 117870, 'no of orders': 15}
+        -> flag=1 quantity=727 price(raw)=117870 price(Rs)=1178.70 no_of_orders=15
+    [1] {'flag': 1, 'quantity': 304, 'price': 117860, 'no of orders': 6}
+        -> flag=1 quantity=304 price(raw)=117860 price(Rs)=1178.60 no_of_orders=6
+    [2] {'flag': 1, 'quantity': 861, 'price': 117850, 'no of orders': 12}
+        -> flag=1 quantity=861 price(raw)=117850 price(Rs)=1178.50 no_of_orders=12
+
+  best_5_sell_data (5 entries):
+    [0] {'flag': 0, 'quantity': 4047, 'price': 117900, 'no of orders': 8}
+        -> flag=0 quantity=4047 price(raw)=117900 price(Rs)=1179.00 no_of_orders=8
+    [1] {'flag': 0, 'quantity': 105, 'price': 117910, 'no of orders': 3}
+        -> flag=0 quantity=105 price(raw)=117910 price(Rs)=1179.10 no_of_orders=3
+    [2] {'flag': 0, 'quantity': 360, 'price': 117920, 'no of orders': 5}
+        -> flag=0 quantity=360 price(raw)=117920 price(Rs)=1179.20 no_of_orders=5

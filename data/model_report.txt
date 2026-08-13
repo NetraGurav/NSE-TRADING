@@ -1,0 +1,24 @@
+====================================================================
+NSE AI/ML SMMA CROSSOVER MODEL EVALUATION REPORT
+====================================================================
+Data Source: Synthetic Replay Dataset
+Train Samples: 277 | Test Samples: 60
+
+MODEL PERFORMANCE METRICS:
+--------------------------------------------------------------------
+Precision:           0.0000
+Recall:              0.0000
+F1-Score:            0.0000
+
+Confusion Matrix (Actual vs Predicted):
+  TN: 55 | FP: 0
+  FN: 5 | TP: 0
+
+SIMULATED TRADING PERFORMANCE COMPARISON:
+--------------------------------------------------------------------
+Total Test Crossovers:            60
+ML-Accepted Crossovers:           0
+Baseline P/L ("Trade All"):        Rs. -410.20
+ML-Filtered P/L ("Trade Accept"):  Rs. +0.00
+P/L Net Improvement:              +100.00%
+====================================================================

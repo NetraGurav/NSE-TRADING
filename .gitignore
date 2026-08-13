@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Python build/compilation files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# Database and logs
+data/app_storage.duckdb
+logs/
+*.log
+
+# Submission package files (temporary folders)
+source_code/
+executable/
+submission/
+
+# OS specific files
+.DS_Store
+Thumbs.db
